@@ -28239,11 +28239,45 @@
         "firms_active_fire_nearby": null,
         "run_at": "2026-11-29T16:47:44.044469+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.681564,
+          36.116203
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.pbs.org/newshour/nation/new-california-insurance-commissioner-has-a-bold-plan-for-state-run-wildfire-insurance",
+        "title": "New California insurance commissioner has a bold plan for state-run wildfire insurance",
+        "snippet": "",
+        "url": "https://www.pbs.org/newshour/nation/new-california-insurance-commissioner-has-a-bold-plan-for-state-run-wildfire-insurance",
+        "source": "PBS",
+        "published_at": "11/29/2026, 06:43 PM, +0000 UTC",
+        "wire": "fire",
+        "fetched_at": "2026-11-30T20:36:23.598337+00:00",
+        "outlet_region": "California",
+        "mention_text": "New California",
+        "osm_display": "New California",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "wildfire_event",
+        "firms_dist_km": null,
+        "firms_frp_mw": null,
+        "firms_brightness": null,
+        "firms_acq_datetime": null,
+        "firms_confidence": null,
+        "firms_daynight": null,
+        "firms_active_fire_nearby": null,
+        "run_at": "2026-11-30T20:48:21.997545+00:00"
+      }
     }
   ],
   "metadata": {
     "wire": "fire",
-    "last_updated": "2026-11-29T16:47:44.047752+00:00",
-    "total_features": 839
+    "last_updated": "2026-11-30T20:48:22.003040+00:00",
+    "total_features": 840
   }
 }
