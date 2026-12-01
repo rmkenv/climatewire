@@ -9182,11 +9182,71 @@
         "usdm_in_drought": null,
         "run_at": "2026-11-27T20:48:30.347612+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.764915,
+          40.388783
+        ]
+      },
+      "properties": {
+        "article_id": "https://stacker.com/stories/ohio/counties-worst-droughts-ohio",
+        "title": "Counties With the Worst Droughts in Ohio",
+        "snippet": "",
+        "url": "https://stacker.com/stories/ohio/counties-worst-droughts-ohio",
+        "source": "Stacker",
+        "published_at": "12/20/2024, 08:00 AM, +0000 UTC",
+        "wire": "drought",
+        "fetched_at": "2026-12-01T00:58:25.018514+00:00",
+        "outlet_region": "Ohio",
+        "mention_text": "Ohio",
+        "osm_display": "Ohio",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "drought_event",
+        "usdm_dm_category": null,
+        "usdm_dm_label": null,
+        "usdm_in_drought": null,
+        "run_at": "2026-12-01T01:07:15.639562+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.070938,
+          44.572021
+        ]
+      },
+      "properties": {
+        "article_id": "https://stacker.com/stories/oregon/counties-worst-droughts-oregon",
+        "title": "Counties With the Worst Droughts in Oregon",
+        "snippet": "",
+        "url": "https://stacker.com/stories/oregon/counties-worst-droughts-oregon",
+        "source": "Stacker",
+        "published_at": "12/20/2024, 08:00 AM, +0000 UTC",
+        "wire": "drought",
+        "fetched_at": "2026-12-01T00:58:25.018514+00:00",
+        "outlet_region": "Oregon",
+        "mention_text": "Oregon",
+        "osm_display": "Oregon",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "drought_event",
+        "usdm_dm_category": null,
+        "usdm_dm_label": null,
+        "usdm_in_drought": null,
+        "run_at": "2026-12-01T01:07:15.639562+00:00"
+      }
     }
   ],
   "metadata": {
     "wire": "drought",
-    "last_updated": "2026-11-29T19:56:40.124317+00:00",
-    "total_features": 328
+    "last_updated": "2026-12-01T01:07:15.641098+00:00",
+    "total_features": 330
   }
 }
