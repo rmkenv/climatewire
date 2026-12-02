@@ -28273,11 +28273,113 @@
         "firms_active_fire_nearby": null,
         "run_at": "2026-11-30T20:48:21.997545+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.055374,
+          38.313515
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sacbee.com/news/california/fires/article318343986.html",
+        "title": "Update: Wildfire in Nevada County in Nevada County - Dec. 1 status",
+        "snippet": "",
+        "url": "https://www.sacbee.com/news/california/fires/article318343986.html",
+        "source": "Sacramento Bee",
+        "published_at": "12/01/2026, 08:44 PM, +0000 UTC",
+        "wire": "fire",
+        "fetched_at": "2026-12-02T05:08:14.275525+00:00",
+        "outlet_region": "Nevada",
+        "mention_text": "Nevada County",
+        "osm_display": "Nevada County",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "wildfire_event",
+        "firms_dist_km": null,
+        "firms_frp_mw": null,
+        "firms_brightness": null,
+        "firms_acq_datetime": null,
+        "firms_confidence": null,
+        "firms_daynight": null,
+        "firms_active_fire_nearby": null,
+        "run_at": "2026-12-02T05:14:41.321793+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.070938,
+          44.572021
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.kdrv.com/news/oregon-wildfire-costs-hit-2-2b-study-warns-of-rising-bills/article_b1a41168-2d4a-44bd-ad4d-f0724533c9c7.html",
+        "title": "Oregon wildfire costs hit $2.2B, study warns of rising bills",
+        "snippet": "",
+        "url": "https://www.kdrv.com/news/oregon-wildfire-costs-hit-2-2b-study-warns-of-rising-bills/article_b1a41168-2d4a-44bd-ad4d-f0724533c9c7.html",
+        "source": "KDRV",
+        "published_at": "12/02/2026, 01:38 AM, +0000 UTC",
+        "wire": "fire",
+        "fetched_at": "2026-12-02T05:08:14.275525+00:00",
+        "outlet_region": "Oregon",
+        "mention_text": "Oregon",
+        "osm_display": "Oregon",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "wildfire_event",
+        "firms_dist_km": null,
+        "firms_frp_mw": null,
+        "firms_brightness": null,
+        "firms_acq_datetime": null,
+        "firms_confidence": null,
+        "firms_daynight": null,
+        "firms_active_fire_nearby": null,
+        "run_at": "2026-12-02T05:14:41.321793+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.862434,
+          40.150032
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.standard.net/news/local/2026/nov/29/red-cross-of-utah-looking-for-support-after-historic-wildfire-season/",
+        "title": "Red Cross of Utah looking for support after historic wildfire season",
+        "snippet": "",
+        "url": "https://www.standard.net/news/local/2026/nov/29/red-cross-of-utah-looking-for-support-after-historic-wildfire-season/",
+        "source": "Standard-Examiner",
+        "published_at": "11/29/2026, 09:33 PM, +0000 UTC",
+        "wire": "fire",
+        "fetched_at": "2026-12-02T05:08:14.275525+00:00",
+        "outlet_region": "Utah",
+        "mention_text": "Utah",
+        "osm_display": "Utah",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "wildfire_event",
+        "firms_dist_km": null,
+        "firms_frp_mw": null,
+        "firms_brightness": null,
+        "firms_acq_datetime": null,
+        "firms_confidence": null,
+        "firms_daynight": null,
+        "firms_active_fire_nearby": null,
+        "run_at": "2026-12-02T05:14:41.321793+00:00"
+      }
     }
   ],
   "metadata": {
     "wire": "fire",
-    "last_updated": "2026-11-30T20:48:22.003040+00:00",
-    "total_features": 840
+    "last_updated": "2026-12-02T05:14:41.326375+00:00",
+    "total_features": 843
   }
 }
