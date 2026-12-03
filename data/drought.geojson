@@ -9242,11 +9242,71 @@
         "usdm_in_drought": null,
         "run_at": "2026-12-01T01:07:15.639562+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.616508,
+          44.268543
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.thecooldown.com/outdoors/northern-wisconsin-drought-stalls-pasture-growth/",
+        "title": "Wisconsin farmer expected 2-foot grass, but 'exceptional drought' left it mere inches tall",
+        "snippet": "",
+        "url": "https://www.thecooldown.com/outdoors/northern-wisconsin-drought-stalls-pasture-growth/",
+        "source": "The Cool Down",
+        "published_at": "10/31/2026, 07:00 AM, +0000 UTC",
+        "wire": "drought",
+        "fetched_at": "2026-12-03T14:26:10.509882+00:00",
+        "outlet_region": "Wisconsin",
+        "mention_text": "Wisconsin",
+        "osm_display": "Wisconsin",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "exceptional_drought",
+        "usdm_dm_category": null,
+        "usdm_dm_label": null,
+        "usdm_in_drought": null,
+        "run_at": "2026-12-03T14:34:31.167853+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.209755,
+          40.590752
+        ]
+      },
+      "properties": {
+        "article_id": "https://newsinfo.inquirer.net/2247635/puerto-galera-under-state-of-calamity-over-severe-water-shortage",
+        "title": "Puerto Galera under state of calamity over severe water shortage",
+        "snippet": "",
+        "url": "https://newsinfo.inquirer.net/2247635/puerto-galera-under-state-of-calamity-over-severe-water-shortage",
+        "source": "Inquirer.net",
+        "published_at": "06/16/2026, 07:00 AM, +0000 UTC",
+        "wire": "drought",
+        "fetched_at": "2026-12-03T14:26:10.509882+00:00",
+        "outlet_region": "Pennsylvania",
+        "mention_text": "Puerto Galera",
+        "osm_display": "Puerto Galera, Pennsylvania",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "water_shortage",
+        "usdm_dm_category": null,
+        "usdm_dm_label": null,
+        "usdm_in_drought": null,
+        "run_at": "2026-12-03T14:34:31.167853+00:00"
+      }
     }
   ],
   "metadata": {
     "wire": "drought",
-    "last_updated": "2026-12-02T10:06:09.748319+00:00",
-    "total_features": 330
+    "last_updated": "2026-12-03T14:34:31.169290+00:00",
+    "total_features": 332
   }
 }
