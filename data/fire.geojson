@@ -28375,11 +28375,79 @@
         "firms_active_fire_nearby": null,
         "run_at": "2026-12-02T05:14:41.321793+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.681564,
+          36.116203
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.theenergymix.com/8-years-after-a-deadly-wildfire-young-families-are-returning-to-this-california-school-district/",
+        "title": "8 Years After a Deadly Wildfire, Young Families Are Returning to This California School District",
+        "snippet": "",
+        "url": "https://www.theenergymix.com/8-years-after-a-deadly-wildfire-young-families-are-returning-to-this-california-school-district/",
+        "source": "The Energy Mix",
+        "published_at": "12/04/2026, 01:08 AM, +0000 UTC",
+        "wire": "fire",
+        "fetched_at": "2026-12-04T16:30:14.010485+00:00",
+        "outlet_region": "California",
+        "mention_text": "california",
+        "osm_display": "california",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "wildfire_event",
+        "firms_dist_km": null,
+        "firms_frp_mw": null,
+        "firms_brightness": null,
+        "firms_acq_datetime": null,
+        "firms_confidence": null,
+        "firms_daynight": null,
+        "firms_active_fire_nearby": null,
+        "run_at": "2026-12-04T16:41:05.369496+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.490494,
+          47.400902
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.yoursourceone.com/columbia_basin/federal-wildfire-aid-approved-for-11-washington-counties-including-grant-chelan-and-douglas/article_90164b99-0893-4758-ba2e-212410f0df4f.html",
+        "title": "Federal wildfire aid approved for 11 Washington counties, including Grant, Chelan, and Douglas",
+        "snippet": "",
+        "url": "https://www.yoursourceone.com/columbia_basin/federal-wildfire-aid-approved-for-11-washington-counties-including-grant-chelan-and-douglas/article_90164b99-0893-4758-ba2e-212410f0df4f.html",
+        "source": "Source ONE News",
+        "published_at": "12/03/2026, 04:57 AM, +0000 UTC",
+        "wire": "fire",
+        "fetched_at": "2026-12-04T16:30:14.010485+00:00",
+        "outlet_region": "Washington",
+        "mention_text": "Washington",
+        "osm_display": "Washington",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "wildfire_event",
+        "firms_dist_km": null,
+        "firms_frp_mw": null,
+        "firms_brightness": null,
+        "firms_acq_datetime": null,
+        "firms_confidence": null,
+        "firms_daynight": null,
+        "firms_active_fire_nearby": null,
+        "run_at": "2026-12-04T16:41:05.369496+00:00"
+      }
     }
   ],
   "metadata": {
     "wire": "fire",
-    "last_updated": "2026-12-03T09:39:38.197762+00:00",
-    "total_features": 843
+    "last_updated": "2026-12-04T16:41:05.373251+00:00",
+    "total_features": 845
   }
 }
