@@ -2261,11 +2261,81 @@
         "usgs_gw_depth_ft": 170.95,
         "run_at": "2026-11-26T20:09:33.869789+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.563461,
+          31.054487
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.dallasnews.com/news/texas/article/big-bend-chisos-basin-water-shortage-restrictions-22557780.php",
+        "title": "Big Bend's Chisos Basin under water restriction after downed power lines impact pumps",
+        "snippet": "",
+        "url": "https://www.dallasnews.com/news/texas/article/big-bend-chisos-basin-water-shortage-restrictions-22557780.php",
+        "source": "Dallas News",
+        "published_at": "12/01/2026, 03:11 AM, +0000 UTC",
+        "wire": "water",
+        "fetched_at": "2026-12-04T19:37:19.933438+00:00",
+        "outlet_region": null,
+        "mention_text": "texas",
+        "osm_display": "texas",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "utility_restriction",
+        "usgs_streamflow_site_no": "08104055",
+        "usgs_streamflow_name": "Chalk Ridge Falls Spgs nr Belton, TX",
+        "usgs_streamflow_dist_km": 5.39,
+        "usgs_streamflow_cfs": 0.15,
+        "usgs_gw_site_no": null,
+        "usgs_gw_name": null,
+        "usgs_gw_dist_km": null,
+        "usgs_gw_depth_ft": null,
+        "run_at": "2026-12-04T19:42:22.770596+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.490494,
+          47.400902
+        ]
+      },
+      "properties": {
+        "article_id": "https://wisevoter.com/world/us/dc/washington/2026/12/04/fort-mcnair-seeks-water-ban-seawall",
+        "title": "Fort McNair Seeks Water Ban Around Seawall",
+        "snippet": "",
+        "url": "https://wisevoter.com/world/us/dc/washington/2026/12/04/fort-mcnair-seeks-water-ban-seawall",
+        "source": "Wisevoter",
+        "published_at": "12/04/2026, 06:42 PM, +0000 UTC",
+        "wire": "water",
+        "fetched_at": "2026-12-04T19:37:19.933438+00:00",
+        "outlet_region": null,
+        "mention_text": "washington",
+        "osm_display": "washington",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "water_scarcity_event",
+        "usgs_streamflow_site_no": "12143400",
+        "usgs_streamflow_name": "SF SNOQUALMIE RIVER AB ALICE CREEK NEAR GARCIA, WA",
+        "usgs_streamflow_dist_km": 7.46,
+        "usgs_streamflow_cfs": 147.0,
+        "usgs_gw_site_no": null,
+        "usgs_gw_name": null,
+        "usgs_gw_dist_km": null,
+        "usgs_gw_depth_ft": null,
+        "run_at": "2026-12-04T19:42:22.770596+00:00"
+      }
     }
   ],
   "metadata": {
     "wire": "water",
-    "last_updated": "2026-12-03T13:12:14.135653+00:00",
-    "total_features": 69
+    "last_updated": "2026-12-04T19:42:22.771440+00:00",
+    "total_features": 71
   }
 }
