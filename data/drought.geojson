@@ -9362,11 +9362,71 @@
         "usdm_in_drought": null,
         "run_at": "2026-12-06T20:00:19.594981+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.928917,
+          35.565342
+        ]
+      },
+      "properties": {
+        "article_id": "https://oklahomafarmreport.com/2026/07/30/drought-monitor-oklahoma-drought-holds-steady-as-exceptional-drought-persists-in-five-counties/",
+        "title": "Drought Monitor: Oklahoma Drought Holds Steady as Exceptional Drought Persists in Five Counties",
+        "snippet": "",
+        "url": "https://oklahomafarmreport.com/2026/07/30/drought-monitor-oklahoma-drought-holds-steady-as-exceptional-drought-persists-in-five-counties/",
+        "source": "Oklahoma Farm Report",
+        "published_at": "07/30/2026, 07:00 AM, +0000 UTC",
+        "wire": "drought",
+        "fetched_at": "2026-12-08T01:13:51.169349+00:00",
+        "outlet_region": "Oklahoma",
+        "mention_text": "Oklahoma",
+        "osm_display": "Oklahoma",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "exceptional_drought",
+        "usdm_dm_category": null,
+        "usdm_dm_label": null,
+        "usdm_in_drought": null,
+        "run_at": "2026-12-08T01:22:21.057941+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.311104,
+          39.059811
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.denvergazette.com/2026/01/22/28-of-county-in-heart-of-colorados-ski-country-experiencing-exceptional-drought/",
+        "title": "28% of county in heart of Colorado\u2019s ski country experiencing \u201cexceptional drought\u201d",
+        "snippet": "",
+        "url": "https://www.denvergazette.com/2026/01/22/28-of-county-in-heart-of-colorados-ski-country-experiencing-exceptional-drought/",
+        "source": "Denver Gazette",
+        "published_at": "01/22/2026, 08:00 AM, +0000 UTC",
+        "wire": "drought",
+        "fetched_at": "2026-12-08T01:13:51.169349+00:00",
+        "outlet_region": "Colorado",
+        "mention_text": "Colorado",
+        "osm_display": "Colorado",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "exceptional_drought",
+        "usdm_dm_category": null,
+        "usdm_dm_label": null,
+        "usdm_in_drought": null,
+        "run_at": "2026-12-08T01:22:21.057941+00:00"
+      }
     }
   ],
   "metadata": {
     "wire": "drought",
-    "last_updated": "2026-12-06T20:00:19.597003+00:00",
-    "total_features": 334
+    "last_updated": "2026-12-08T01:22:21.060772+00:00",
+    "total_features": 336
   }
 }
