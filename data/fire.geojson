@@ -28545,11 +28545,45 @@
         "firms_active_fire_nearby": null,
         "run_at": "2026-12-07T21:18:03.268874+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.681564,
+          36.116203
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.reuters.com/legal/litigation/california-wildfire-arsonist-gets-34-years-life-prison-2026-12-08/",
+        "title": "California wildfire arsonist gets 34 years to life in prison",
+        "snippet": "",
+        "url": "https://www.reuters.com/legal/litigation/california-wildfire-arsonist-gets-34-years-life-prison-2026-12-08/",
+        "source": "Reuters",
+        "published_at": "12/08/2026, 03:24 AM, +0000 UTC",
+        "wire": "fire",
+        "fetched_at": "2026-12-08T19:52:01.741453+00:00",
+        "outlet_region": "California",
+        "mention_text": "California",
+        "osm_display": "California",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "wildfire_event",
+        "firms_dist_km": null,
+        "firms_frp_mw": null,
+        "firms_brightness": null,
+        "firms_acq_datetime": null,
+        "firms_confidence": null,
+        "firms_daynight": null,
+        "firms_active_fire_nearby": null,
+        "run_at": "2026-12-08T20:03:42.469914+00:00"
+      }
     }
   ],
   "metadata": {
     "wire": "fire",
-    "last_updated": "2026-12-07T21:18:03.273570+00:00",
-    "total_features": 848
+    "last_updated": "2026-12-08T20:03:42.475649+00:00",
+    "total_features": 849
   }
 }
