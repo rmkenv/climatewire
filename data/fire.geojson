@@ -28579,11 +28579,45 @@
         "firms_active_fire_nearby": null,
         "run_at": "2026-12-08T20:03:42.469914+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.478828,
+          44.240459
+        ]
+      },
+      "properties": {
+        "article_id": "https://dailydispatch.com/fire-news/idaho/living-in-an-era-of-fire-experts-convene-at-exploring-wildfire-with-the-conversation-in-idaho-2/",
+        "title": "Living in an era of fire: Experts convene at \u2018Exploring Wildfire with The Conversation\u2019 in Idaho",
+        "snippet": "",
+        "url": "https://dailydispatch.com/fire-news/idaho/living-in-an-era-of-fire-experts-convene-at-exploring-wildfire-with-the-conversation-in-idaho-2/",
+        "source": "DailyDispatch.com",
+        "published_at": "12/08/2026, 04:29 PM, +0000 UTC",
+        "wire": "fire",
+        "fetched_at": "2026-12-09T22:52:57.468223+00:00",
+        "outlet_region": "Ohio",
+        "mention_text": "Idaho",
+        "osm_display": "Idaho",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "wildfire_event",
+        "firms_dist_km": null,
+        "firms_frp_mw": null,
+        "firms_brightness": null,
+        "firms_acq_datetime": null,
+        "firms_confidence": null,
+        "firms_daynight": null,
+        "firms_active_fire_nearby": null,
+        "run_at": "2026-12-09T23:06:11.672213+00:00"
+      }
     }
   ],
   "metadata": {
     "wire": "fire",
-    "last_updated": "2026-12-08T20:03:42.475649+00:00",
-    "total_features": 849
+    "last_updated": "2026-12-09T23:06:11.677962+00:00",
+    "total_features": 850
   }
 }
