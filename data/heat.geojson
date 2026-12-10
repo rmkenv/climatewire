@@ -7820,11 +7820,45 @@
         "wbgt_flag": "green",
         "run_at": "2026-11-17T18:56:29.072828+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.490494,
+          47.400902
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.kuow.org/stories/five-years-after-the-dome-washington-is-still-vulnerable-to-extreme-heat",
+        "title": "5 years after the dome: Washington remains vulnerable to extreme heat",
+        "snippet": "",
+        "url": "https://www.kuow.org/stories/five-years-after-the-dome-washington-is-still-vulnerable-to-extreme-heat",
+        "source": "KUOW",
+        "published_at": "06/29/2026, 07:00 AM, +0000 UTC",
+        "wire": "heat",
+        "fetched_at": "2026-12-10T00:26:02.850786+00:00",
+        "outlet_region": "Washington",
+        "mention_text": "Washington",
+        "osm_display": "Washington",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "heat_event",
+        "sensor_obs_time": "2026-12-09T23:00",
+        "sensor_temp_f": 42.6,
+        "sensor_rh_pct": 86,
+        "sensor_wind_mph": 6.5,
+        "sensor_solar_wm2": 0.0,
+        "wbgt_f": 38.3,
+        "wbgt_flag": "green",
+        "run_at": "2026-12-10T00:38:04.091667+00:00"
+      }
     }
   ],
   "metadata": {
     "wire": "heat",
-    "last_updated": "2026-12-08T21:50:26.733681+00:00",
-    "total_features": 230
+    "last_updated": "2026-12-10T00:38:04.093073+00:00",
+    "total_features": 231
   }
 }
