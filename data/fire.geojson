@@ -28749,11 +28749,79 @@
         "firms_active_fire_nearby": null,
         "run_at": "2026-12-12T01:08:52.507030+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.490494,
+          47.400902
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.cbc.ca/news/canada/british-columbia/washington-residents-lawsuit-wildfire-osoyoos-bc-okanagan-9.7459107",
+        "title": "2 Washington residents ordered to pay around $3.5M for sparking 2023 wildfire that spread to B.C.'s Okanagan",
+        "snippet": "",
+        "url": "https://www.cbc.ca/news/canada/british-columbia/washington-residents-lawsuit-wildfire-osoyoos-bc-okanagan-9.7459107",
+        "source": "CBC",
+        "published_at": "12/12/2026, 05:06 PM, +0000 UTC",
+        "wire": "fire",
+        "fetched_at": "2026-12-12T23:28:51.987490+00:00",
+        "outlet_region": "Washington",
+        "mention_text": "Washington",
+        "osm_display": "Washington",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "wildfire_event",
+        "firms_dist_km": null,
+        "firms_frp_mw": null,
+        "firms_brightness": null,
+        "firms_acq_datetime": null,
+        "firms_confidence": null,
+        "firms_daynight": null,
+        "firms_active_fire_nearby": null,
+        "run_at": "2026-12-12T23:41:00.964022+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.563461,
+          31.054487
+        ]
+      },
+      "properties": {
+        "article_id": "https://dailydispatch.com/fire-news/wildland/texas-am-system-demonstrates-autonomous-wildfire-fighting-technology-for-more-than-200-firefighters-and-partners-2/",
+        "title": "Texas A&M system demonstrates autonomous wildfire-fighting technology for more than 200 firefighters and partners",
+        "snippet": "",
+        "url": "https://dailydispatch.com/fire-news/wildland/texas-am-system-demonstrates-autonomous-wildfire-fighting-technology-for-more-than-200-firefighters-and-partners-2/",
+        "source": "DailyDispatch.com",
+        "published_at": "12/12/2026, 08:18 AM, +0000 UTC",
+        "wire": "fire",
+        "fetched_at": "2026-12-12T23:28:51.987490+00:00",
+        "outlet_region": "Ohio",
+        "mention_text": "texas",
+        "osm_display": "texas",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "wildfire_event",
+        "firms_dist_km": null,
+        "firms_frp_mw": null,
+        "firms_brightness": null,
+        "firms_acq_datetime": null,
+        "firms_confidence": null,
+        "firms_daynight": null,
+        "firms_active_fire_nearby": null,
+        "run_at": "2026-12-12T23:41:00.964022+00:00"
+      }
     }
   ],
   "metadata": {
     "wire": "fire",
-    "last_updated": "2026-12-12T01:08:52.511775+00:00",
-    "total_features": 854
+    "last_updated": "2026-12-12T23:41:00.968719+00:00",
+    "total_features": 856
   }
 }
