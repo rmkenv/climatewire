@@ -9452,11 +9452,41 @@
         "usdm_in_drought": null,
         "run_at": "2026-12-08T23:12:56.839346+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.986137,
+          40.349457
+        ]
+      },
+      "properties": {
+        "article_id": "https://stacker.com/stories/illinois/counties-worst-droughts-illinois",
+        "title": "Counties With the Worst Droughts in Illinois",
+        "snippet": "",
+        "url": "https://stacker.com/stories/illinois/counties-worst-droughts-illinois",
+        "source": "Stacker",
+        "published_at": "12/20/2024, 08:00 AM, +0000 UTC",
+        "wire": "drought",
+        "fetched_at": "2026-12-12T05:03:55.446139+00:00",
+        "outlet_region": "Illinois",
+        "mention_text": "Illinois",
+        "osm_display": "Illinois",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "drought_event",
+        "usdm_dm_category": null,
+        "usdm_dm_label": null,
+        "usdm_in_drought": null,
+        "run_at": "2026-12-12T05:12:31.648555+00:00"
+      }
     }
   ],
   "metadata": {
     "wire": "drought",
-    "last_updated": "2026-12-11T05:23:54.799144+00:00",
-    "total_features": 337
+    "last_updated": "2026-12-12T05:12:31.650318+00:00",
+    "total_features": 338
   }
 }
