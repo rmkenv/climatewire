@@ -28613,11 +28613,147 @@
         "firms_active_fire_nearby": null,
         "run_at": "2026-12-09T23:06:11.672213+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.055374,
+          38.313515
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.captiveinternational.com/nevada-regulators-approve-dollar275m-wildfire-insurance-policy-for-nv-energy-customers",
+        "title": "Nevada regulators approve $275m wildfire insurance policy for NV Energy customers",
+        "snippet": "",
+        "url": "https://www.captiveinternational.com/nevada-regulators-approve-dollar275m-wildfire-insurance-policy-for-nv-energy-customers",
+        "source": "Captive International",
+        "published_at": "12/11/2026, 01:10 PM, +0000 UTC",
+        "wire": "fire",
+        "fetched_at": "2026-12-12T00:56:28.981148+00:00",
+        "outlet_region": "Nevada",
+        "mention_text": "Nevada",
+        "osm_display": "Nevada",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "wildfire_event",
+        "firms_dist_km": null,
+        "firms_frp_mw": null,
+        "firms_brightness": null,
+        "firms_acq_datetime": null,
+        "firms_confidence": null,
+        "firms_daynight": null,
+        "firms_active_fire_nearby": null,
+        "run_at": "2026-12-12T01:08:52.507030+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.681564,
+          36.116203
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.nbcnews.com/news/us-news/california-wildfire-arsonist-gets-34-years-life-prison-park-fire-rcna613447",
+        "title": "California wildfire arsonist gets 34 years to life in prison",
+        "snippet": "",
+        "url": "https://www.nbcnews.com/news/us-news/california-wildfire-arsonist-gets-34-years-life-prison-park-fire-rcna613447",
+        "source": "NBC News",
+        "published_at": "12/08/2026, 08:22 AM, +0000 UTC",
+        "wire": "fire",
+        "fetched_at": "2026-12-12T00:56:28.981148+00:00",
+        "outlet_region": "California",
+        "mention_text": "California",
+        "osm_display": "California",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "wildfire_event",
+        "firms_dist_km": null,
+        "firms_frp_mw": null,
+        "firms_brightness": null,
+        "firms_acq_datetime": null,
+        "firms_confidence": null,
+        "firms_daynight": null,
+        "firms_active_fire_nearby": null,
+        "run_at": "2026-12-12T01:08:52.507030+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.070938,
+          44.572021
+        ]
+      },
+      "properties": {
+        "article_id": "https://dailydispatch.com/fire-news/oregon/medford-begins-large-scale-wildfire-mitigation-project/",
+        "title": "Medford begins large-scale wildfire mitigation project",
+        "snippet": "",
+        "url": "https://dailydispatch.com/fire-news/oregon/medford-begins-large-scale-wildfire-mitigation-project/",
+        "source": "DailyDispatch.com",
+        "published_at": "12/09/2026, 03:24 PM, +0000 UTC",
+        "wire": "fire",
+        "fetched_at": "2026-12-12T00:56:28.981148+00:00",
+        "outlet_region": "Ohio",
+        "mention_text": "oregon",
+        "osm_display": "oregon, Ohio",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "wildfire_event",
+        "firms_dist_km": null,
+        "firms_frp_mw": null,
+        "firms_brightness": null,
+        "firms_acq_datetime": null,
+        "firms_confidence": null,
+        "firms_daynight": null,
+        "firms_active_fire_nearby": null,
+        "run_at": "2026-12-12T01:08:52.507030+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.536095,
+          43.326618
+        ]
+      },
+      "properties": {
+        "article_id": "https://walberg.house.gov/media/press-releases/michigan-republican-delegation-sends-letter-demanding-action-canadian",
+        "title": "Michigan Republican Delegation Sends Letter Demanding Action on Canadian Wildfires",
+        "snippet": "",
+        "url": "https://walberg.house.gov/media/press-releases/michigan-republican-delegation-sends-letter-demanding-action-canadian",
+        "source": "Congressman Tim Walberg | (.gov)",
+        "published_at": "07/17/2026, 07:00 AM, +0000 UTC",
+        "wire": "fire",
+        "fetched_at": "2026-12-12T00:56:28.981148+00:00",
+        "outlet_region": "Michigan",
+        "mention_text": "Michigan",
+        "osm_display": "Michigan",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "wildfire_event",
+        "firms_dist_km": null,
+        "firms_frp_mw": null,
+        "firms_brightness": null,
+        "firms_acq_datetime": null,
+        "firms_confidence": null,
+        "firms_daynight": null,
+        "firms_active_fire_nearby": null,
+        "run_at": "2026-12-12T01:08:52.507030+00:00"
+      }
     }
   ],
   "metadata": {
     "wire": "fire",
-    "last_updated": "2026-12-11T01:01:37.411072+00:00",
-    "total_features": 850
+    "last_updated": "2026-12-12T01:08:52.511775+00:00",
+    "total_features": 854
   }
 }
