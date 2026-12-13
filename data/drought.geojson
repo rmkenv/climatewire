@@ -9482,11 +9482,41 @@
         "usdm_in_drought": null,
         "run_at": "2026-12-12T05:12:31.648555+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.137341,
+          36.174969
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.weforum.org/stories/food-water-and-clean-air/water-shortage-supply-drought-nevada",
+        "title": "Las Vegas is tackling drought with a ban on decorative grass",
+        "snippet": "",
+        "url": "https://www.weforum.org/stories/food-water-and-clean-air/water-shortage-supply-drought-nevada",
+        "source": "World Economic Forum",
+        "published_at": "06/23/2021, 07:00 AM, +0000 UTC",
+        "wire": "drought",
+        "fetched_at": "2026-12-13T03:54:26.382696+00:00",
+        "outlet_region": null,
+        "mention_text": "Las Vegas",
+        "osm_display": "Las Vegas",
+        "osm_type": "city",
+        "geocoded": true,
+        "event_type": "drought_event",
+        "usdm_dm_category": null,
+        "usdm_dm_label": null,
+        "usdm_in_drought": null,
+        "run_at": "2026-12-13T04:02:43.738060+00:00"
+      }
     }
   ],
   "metadata": {
     "wire": "drought",
-    "last_updated": "2026-12-12T05:12:31.650318+00:00",
-    "total_features": 338
+    "last_updated": "2026-12-13T04:02:43.739327+00:00",
+    "total_features": 339
   }
 }
