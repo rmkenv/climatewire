@@ -29021,11 +29021,113 @@
         "firms_active_fire_nearby": null,
         "run_at": "2026-12-16T03:29:56.684234+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.070938,
+          44.572021
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.dvidshub.net/news/581558/oregon-guard-members-reflect-2026-wildfire-season",
+        "title": "News - Oregon Guard Members Reflect on the 2026 Wildfire Season",
+        "snippet": "",
+        "url": "https://www.dvidshub.net/news/581558/oregon-guard-members-reflect-2026-wildfire-season",
+        "source": "DVIDS",
+        "published_at": "12/16/2026, 01:48 PM, +0000 UTC",
+        "wire": "fire",
+        "fetched_at": "2026-12-16T18:30:16.252001+00:00",
+        "outlet_region": "Oregon",
+        "mention_text": "Wildfire Season news",
+        "osm_display": "Wildfire Season news, Oregon",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "wildfire_event",
+        "firms_dist_km": null,
+        "firms_frp_mw": null,
+        "firms_brightness": null,
+        "firms_acq_datetime": null,
+        "firms_confidence": null,
+        "firms_daynight": null,
+        "firms_active_fire_nearby": null,
+        "run_at": "2026-12-16T18:41:09.713534+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.070938,
+          44.572021
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.dvidshub.net/image/10161534/oregon-citizen-soldiers-and-airmen-reflect-2026-wildfire-season",
+        "title": "Images - Oregon Citizen Soldiers and Airmen reflect on the 2026 wildfire season",
+        "snippet": "",
+        "url": "https://www.dvidshub.net/image/10161534/oregon-citizen-soldiers-and-airmen-reflect-2026-wildfire-season",
+        "source": "DVIDS",
+        "published_at": "12/16/2026, 02:05 PM, +0000 UTC",
+        "wire": "fire",
+        "fetched_at": "2026-12-16T18:30:16.252001+00:00",
+        "outlet_region": "Oregon",
+        "mention_text": "oregon",
+        "osm_display": "oregon",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "wildfire_event",
+        "firms_dist_km": null,
+        "firms_frp_mw": null,
+        "firms_brightness": null,
+        "firms_acq_datetime": null,
+        "firms_confidence": null,
+        "firms_daynight": null,
+        "firms_active_fire_nearby": null,
+        "run_at": "2026-12-16T18:41:09.713534+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.070938,
+          44.572021
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.dvidshub.net/image/10161515/oregon-citizen-soldiers-and-airmen-reflect-2026-wildfire-season",
+        "title": "Oregon Citizen Soldiers and Airmen reflect on the 2026 wildfire season [Image 6 of 6]",
+        "snippet": "",
+        "url": "https://www.dvidshub.net/image/10161515/oregon-citizen-soldiers-and-airmen-reflect-2026-wildfire-season",
+        "source": "DVIDS",
+        "published_at": "12/16/2026, 01:48 PM, +0000 UTC",
+        "wire": "fire",
+        "fetched_at": "2026-12-16T18:30:16.252001+00:00",
+        "outlet_region": "Oregon",
+        "mention_text": "Oregon",
+        "osm_display": "Oregon",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "wildfire_event",
+        "firms_dist_km": null,
+        "firms_frp_mw": null,
+        "firms_brightness": null,
+        "firms_acq_datetime": null,
+        "firms_confidence": null,
+        "firms_daynight": null,
+        "firms_active_fire_nearby": null,
+        "run_at": "2026-12-16T18:41:09.713534+00:00"
+      }
     }
   ],
   "metadata": {
     "wire": "fire",
-    "last_updated": "2026-12-16T03:29:56.688683+00:00",
-    "total_features": 862
+    "last_updated": "2026-12-16T18:41:09.718008+00:00",
+    "total_features": 865
   }
 }
