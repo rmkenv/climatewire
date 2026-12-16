@@ -7854,11 +7854,45 @@
         "wbgt_flag": "green",
         "run_at": "2026-12-10T00:38:04.091667+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.928917,
+          35.565342
+        ]
+      },
+      "properties": {
+        "article_id": "https://oklahomafarmreport.com/ag-news-blog/939998/persistent-heat-dome-delays-relief-for-oklahoma-farmers",
+        "title": "Persistent Heat Dome Delays Relief for Oklahoma Farmers",
+        "snippet": "",
+        "url": "https://oklahomafarmreport.com/ag-news-blog/939998/persistent-heat-dome-delays-relief-for-oklahoma-farmers",
+        "source": "Oklahoma Farm Report",
+        "published_at": "12/15/2026, 10:51 AM, +0000 UTC",
+        "wire": "heat",
+        "fetched_at": "2026-12-16T19:43:00.770440+00:00",
+        "outlet_region": "Oklahoma",
+        "mention_text": "oklahoma",
+        "osm_display": "oklahoma",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "heat_dome",
+        "sensor_obs_time": "2026-12-16T23:00",
+        "sensor_temp_f": 40.5,
+        "sensor_rh_pct": 79,
+        "sensor_wind_mph": 20.6,
+        "sensor_solar_wm2": 0.0,
+        "wbgt_f": 29.6,
+        "wbgt_flag": "green",
+        "run_at": "2026-12-16T19:55:32.009530+00:00"
+      }
     }
   ],
   "metadata": {
     "wire": "heat",
-    "last_updated": "2026-12-16T04:47:17.573374+00:00",
-    "total_features": 231
+    "last_updated": "2026-12-16T19:55:32.010842+00:00",
+    "total_features": 232
   }
 }
