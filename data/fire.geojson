@@ -29123,11 +29123,45 @@
         "firms_active_fire_nearby": null,
         "run_at": "2026-12-16T18:41:09.713534+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.248482,
+          34.840515
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.abqjournal.com/news/more-fires-fewer-acres-how-new-mexico-averted-catastrophe-in-the-busiest-wildfire-season-since-2011/3182399",
+        "title": "New Mexico contained a record surge of wildfires",
+        "snippet": "",
+        "url": "https://www.abqjournal.com/news/more-fires-fewer-acres-how-new-mexico-averted-catastrophe-in-the-busiest-wildfire-season-since-2011/3182399",
+        "source": "Albuquerque Journal",
+        "published_at": "12/17/2026, 03:08 AM, +0000 UTC",
+        "wire": "fire",
+        "fetched_at": "2026-12-17T14:43:28.179733+00:00",
+        "outlet_region": "New Mexico",
+        "mention_text": "New Mexico",
+        "osm_display": "New Mexico",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "wildfire_event",
+        "firms_dist_km": null,
+        "firms_frp_mw": null,
+        "firms_brightness": null,
+        "firms_acq_datetime": null,
+        "firms_confidence": null,
+        "firms_daynight": null,
+        "firms_active_fire_nearby": null,
+        "run_at": "2026-12-17T14:55:44.488546+00:00"
+      }
     }
   ],
   "metadata": {
     "wire": "fire",
-    "last_updated": "2026-12-16T18:41:09.718008+00:00",
-    "total_features": 865
+    "last_updated": "2026-12-17T14:55:44.493131+00:00",
+    "total_features": 866
   }
 }
