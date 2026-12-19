@@ -29157,11 +29157,45 @@
         "firms_active_fire_nearby": null,
         "run_at": "2026-12-17T14:55:44.488546+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.268082,
+          41.12537
+        ]
+      },
+      "properties": {
+        "article_id": "https://dailydispatch.com/fire-news/nebraska/nebraska-volunteer-fire-departments-to-receive-wildfire-relief-grants/",
+        "title": "Nebraska volunteer fire departments to receive wildfire relief grants",
+        "snippet": "",
+        "url": "https://dailydispatch.com/fire-news/nebraska/nebraska-volunteer-fire-departments-to-receive-wildfire-relief-grants/",
+        "source": "DailyDispatch.com",
+        "published_at": "12/18/2026, 03:18 PM, +0000 UTC",
+        "wire": "fire",
+        "fetched_at": "2026-12-19T13:41:17.799939+00:00",
+        "outlet_region": "Ohio",
+        "mention_text": "Nebraska",
+        "osm_display": "Nebraska, Ohio",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "wildfire_event",
+        "firms_dist_km": null,
+        "firms_frp_mw": null,
+        "firms_brightness": null,
+        "firms_acq_datetime": null,
+        "firms_confidence": null,
+        "firms_daynight": null,
+        "firms_active_fire_nearby": null,
+        "run_at": "2026-12-19T13:53:11.882864+00:00"
+      }
     }
   ],
   "metadata": {
     "wire": "fire",
-    "last_updated": "2026-12-18T14:42:17.930178+00:00",
-    "total_features": 866
+    "last_updated": "2026-12-19T13:53:11.887228+00:00",
+    "total_features": 867
   }
 }
