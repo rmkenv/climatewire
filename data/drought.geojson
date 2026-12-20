@@ -9512,11 +9512,41 @@
         "usdm_in_drought": null,
         "run_at": "2026-12-13T04:02:43.738060+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.928917,
+          35.565342
+        ]
+      },
+      "properties": {
+        "article_id": "https://oklahomafarmreport.com/ag-news-blog/939054/drought-monitor-exceptional-drought-persists-in-oklahoma-as-august-ends",
+        "title": "Drought Monitor: Exceptional Drought Persists in Oklahoma as August Ends",
+        "snippet": "",
+        "url": "https://oklahomafarmreport.com/ag-news-blog/939054/drought-monitor-exceptional-drought-persists-in-oklahoma-as-august-ends",
+        "source": "Oklahoma Farm Report",
+        "published_at": "12/15/2026, 01:57 PM, +0000 UTC",
+        "wire": "drought",
+        "fetched_at": "2026-12-20T16:48:18.490644+00:00",
+        "outlet_region": "Oklahoma",
+        "mention_text": "Oklahoma",
+        "osm_display": "Oklahoma",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "exceptional_drought",
+        "usdm_dm_category": null,
+        "usdm_dm_label": null,
+        "usdm_in_drought": null,
+        "run_at": "2026-12-20T16:56:05.769811+00:00"
+      }
     }
   ],
   "metadata": {
     "wire": "drought",
-    "last_updated": "2026-12-19T16:29:56.835723+00:00",
-    "total_features": 339
+    "last_updated": "2026-12-20T16:56:05.771250+00:00",
+    "total_features": 340
   }
 }
