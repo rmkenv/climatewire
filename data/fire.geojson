@@ -29191,11 +29191,113 @@
         "firms_active_fire_nearby": null,
         "run_at": "2026-12-19T13:53:11.882864+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.490494,
+          47.400902
+        ]
+      },
+      "properties": {
+        "article_id": "https://washingtonstatestandard.com/2026/12/20/after-a-deadly-wildfire-season-prevention-matters-more-than-ever-for-the-health-of-washingtonians/",
+        "title": "Commentary: After a deadly wildfire season, prevention matters more than ever for the health of Washingtonians",
+        "snippet": "",
+        "url": "https://washingtonstatestandard.com/2026/12/20/after-a-deadly-wildfire-season-prevention-matters-more-than-ever-for-the-health-of-washingtonians/",
+        "source": "Washington State Standard",
+        "published_at": "12/20/2026, 06:05 PM, +0000 UTC",
+        "wire": "fire",
+        "fetched_at": "2026-12-21T17:21:59.990960+00:00",
+        "outlet_region": null,
+        "mention_text": "Washingtonians",
+        "osm_display": "Washingtonians",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "wildfire_event",
+        "firms_dist_km": null,
+        "firms_frp_mw": null,
+        "firms_brightness": null,
+        "firms_acq_datetime": null,
+        "firms_confidence": null,
+        "firms_daynight": null,
+        "firms_active_fire_nearby": null,
+        "run_at": "2026-12-21T17:33:33.012222+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.681564,
+          36.116203
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.kqed.org/news/12115099/senate-farm-bill-delays-cuts-to-snap-bolsters-wildfire-research-in-california",
+        "title": "Senate Farm Bill Delays Cuts to SNAP, Bolsters Wildfire Research in California",
+        "snippet": "",
+        "url": "https://www.kqed.org/news/12115099/senate-farm-bill-delays-cuts-to-snap-bolsters-wildfire-research-in-california",
+        "source": "KQED",
+        "published_at": "12/20/2026, 11:08 PM, +0000 UTC",
+        "wire": "fire",
+        "fetched_at": "2026-12-21T17:21:59.990960+00:00",
+        "outlet_region": "California",
+        "mention_text": "California",
+        "osm_display": "California",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "wildfire_event",
+        "firms_dist_km": null,
+        "firms_frp_mw": null,
+        "firms_brightness": null,
+        "firms_acq_datetime": null,
+        "firms_confidence": null,
+        "firms_daynight": null,
+        "firms_active_fire_nearby": null,
+        "run_at": "2026-12-21T17:33:33.012222+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.30249,
+          42.755966
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.blm.gov/blog/2026-07-28/blm-wyoming-explores-emergency-response-and-rehabilitation-after-wildfire",
+        "title": "BLM Wyoming Explores Emergency Response and Rehabilitation after Wildfire",
+        "snippet": "",
+        "url": "https://www.blm.gov/blog/2026-07-28/blm-wyoming-explores-emergency-response-and-rehabilitation-after-wildfire",
+        "source": "Bureau of Land Management (.gov)",
+        "published_at": "07/28/2026, 07:00 AM, +0000 UTC",
+        "wire": "fire",
+        "fetched_at": "2026-12-21T17:21:59.990960+00:00",
+        "outlet_region": "Wyoming",
+        "mention_text": "Wyoming Explores Emergency Response",
+        "osm_display": "Wyoming Explores Emergency Response",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "wildfire_event",
+        "firms_dist_km": null,
+        "firms_frp_mw": null,
+        "firms_brightness": null,
+        "firms_acq_datetime": null,
+        "firms_confidence": null,
+        "firms_daynight": null,
+        "firms_active_fire_nearby": null,
+        "run_at": "2026-12-21T17:33:33.012222+00:00"
+      }
     }
   ],
   "metadata": {
     "wire": "fire",
-    "last_updated": "2026-12-20T14:06:34.383329+00:00",
-    "total_features": 867
+    "last_updated": "2026-12-21T17:33:33.017081+00:00",
+    "total_features": 870
   }
 }
