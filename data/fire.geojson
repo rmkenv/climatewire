@@ -29293,11 +29293,45 @@
         "firms_active_fire_nearby": null,
         "run_at": "2026-12-21T17:33:33.012222+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.563461,
+          31.054487
+        ]
+      },
+      "properties": {
+        "article_id": "https://tradersunion.com/news/regulators/show/4812791-texas-wildfire-tax-relief-bill/",
+        "title": "U.S. House bill would extend tax relief to Texas wildfire victims",
+        "snippet": "",
+        "url": "https://tradersunion.com/news/regulators/show/4812791-texas-wildfire-tax-relief-bill/",
+        "source": "Traders Union",
+        "published_at": "12/21/2026, 08:18 PM, +0000 UTC",
+        "wire": "fire",
+        "fetched_at": "2026-12-22T15:23:17.506007+00:00",
+        "outlet_region": "Texas",
+        "mention_text": "Texas",
+        "osm_display": "Texas",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "wildfire_event",
+        "firms_dist_km": null,
+        "firms_frp_mw": null,
+        "firms_brightness": null,
+        "firms_acq_datetime": null,
+        "firms_confidence": null,
+        "firms_daynight": null,
+        "firms_active_fire_nearby": null,
+        "run_at": "2026-12-22T15:34:38.151559+00:00"
+      }
     }
   ],
   "metadata": {
     "wire": "fire",
-    "last_updated": "2026-12-21T17:33:33.017081+00:00",
-    "total_features": 870
+    "last_updated": "2026-12-22T15:34:38.157164+00:00",
+    "total_features": 871
   }
 }
