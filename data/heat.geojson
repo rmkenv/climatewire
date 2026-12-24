@@ -7888,11 +7888,45 @@
         "wbgt_flag": "green",
         "run_at": "2026-12-16T19:55:32.009530+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.900192,
+          45.694454
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.startribune.com/get-ready-to-swelter-as-a-heat-dome-settles-over-minnesota-for-the-next-week/601867031",
+        "title": "Sunday scorcher: Twin Cities residents seek relief as \u2018heat dome\u2019 settles over Minnesota",
+        "snippet": "",
+        "url": "https://www.startribune.com/get-ready-to-swelter-as-a-heat-dome-settles-over-minnesota-for-the-next-week/601867031",
+        "source": "Star Tribune",
+        "published_at": "07/12/2026, 07:00 AM, +0000 UTC",
+        "wire": "heat",
+        "fetched_at": "2026-12-24T16:54:40.262809+00:00",
+        "outlet_region": "Wyoming",
+        "mention_text": "Minnesota",
+        "osm_display": "Minnesota, Wyoming",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "heat_dome",
+        "sensor_obs_time": "2026-12-24T23:00",
+        "sensor_temp_f": 9.7,
+        "sensor_rh_pct": 70,
+        "sensor_wind_mph": 10.3,
+        "sensor_solar_wm2": 0.0,
+        "wbgt_f": 3.7,
+        "wbgt_flag": "green",
+        "run_at": "2026-12-24T17:06:06.561085+00:00"
+      }
     }
   ],
   "metadata": {
     "wire": "heat",
-    "last_updated": "2026-12-23T17:08:18.403430+00:00",
-    "total_features": 232
+    "last_updated": "2026-12-24T17:06:06.563041+00:00",
+    "total_features": 233
   }
 }
