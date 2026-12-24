@@ -9572,11 +9572,221 @@
         "usdm_in_drought": null,
         "run_at": "2026-12-22T18:53:06.418255+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.616508,
+          44.268543
+        ]
+      },
+      "properties": {
+        "article_id": "https://forestrynews.blogs.govdelivery.com/2026/10/08/parts-of-northern-wisconsin-experience-exceptional-drought-conditions/",
+        "title": "Parts Of Northern Wisconsin Experience \u201cExceptional Drought\u201d Conditions |",
+        "snippet": "",
+        "url": "https://forestrynews.blogs.govdelivery.com/2026/10/08/parts-of-northern-wisconsin-experience-exceptional-drought-conditions/",
+        "source": "Wisconsin DNR Forestry News",
+        "published_at": "10/08/2026, 07:00 AM, +0000 UTC",
+        "wire": "drought",
+        "fetched_at": "2026-12-24T18:16:56.404278+00:00",
+        "outlet_region": "Wisconsin",
+        "mention_text": "Parts Of Northern Wisconsin Experience",
+        "osm_display": "Parts Of Northern Wisconsin Experience",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "exceptional_drought",
+        "usdm_dm_category": null,
+        "usdm_dm_label": null,
+        "usdm_in_drought": null,
+        "run_at": "2026-12-24T18:25:42.245322+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.784012,
+          47.528912
+        ]
+      },
+      "properties": {
+        "article_id": "https://northdakotamonitor.com/2026/08/18/north-dakota-governor-declares-drought-emergency-activates-livestock-water-assistance-program/",
+        "title": "North Dakota governor declares drought emergency, activates livestock water assistance program",
+        "snippet": "",
+        "url": "https://northdakotamonitor.com/2026/08/18/north-dakota-governor-declares-drought-emergency-activates-livestock-water-assistance-program/",
+        "source": "North Dakota Monitor",
+        "published_at": "08/18/2026, 07:00 AM, +0000 UTC",
+        "wire": "drought",
+        "fetched_at": "2026-12-24T18:16:56.404278+00:00",
+        "outlet_region": "North Dakota",
+        "mention_text": "North Dakota",
+        "osm_display": "North Dakota",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "drought_declaration",
+        "usdm_dm_category": null,
+        "usdm_dm_label": null,
+        "usdm_in_drought": null,
+        "run_at": "2026-12-24T18:25:42.245322+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.806419,
+          35.630066
+        ]
+      },
+      "properties": {
+        "article_id": "https://ncnewsline.com/2026/07/09/half-of-north-carolina-is-now-in-extreme-or-exceptional-drought/",
+        "title": "Half of North Carolina is now in extreme or exceptional drought",
+        "snippet": "",
+        "url": "https://ncnewsline.com/2026/07/09/half-of-north-carolina-is-now-in-extreme-or-exceptional-drought/",
+        "source": "NC Newsline",
+        "published_at": "07/09/2026, 07:00 AM, +0000 UTC",
+        "wire": "drought",
+        "fetched_at": "2026-12-24T18:16:56.404278+00:00",
+        "outlet_region": "North Carolina",
+        "mention_text": "North Carolina",
+        "osm_display": "North Carolina",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "exceptional_drought",
+        "usdm_dm_category": null,
+        "usdm_dm_label": null,
+        "usdm_in_drought": null,
+        "run_at": "2026-12-24T18:25:42.245322+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.070938,
+          44.572021
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.kgw.com/article/tech/science/environment/half-of-oregon-is-under-drought-emergency-josephine-wasco-counties/283-f137a9c6-dcd4-466b-9a7e-497e7f7ade65",
+        "title": "More than half of Oregon counties now under drought emergency",
+        "snippet": "",
+        "url": "https://www.kgw.com/article/tech/science/environment/half-of-oregon-is-under-drought-emergency-josephine-wasco-counties/283-f137a9c6-dcd4-466b-9a7e-497e7f7ade65",
+        "source": "KGW",
+        "published_at": "06/24/2026, 07:00 AM, +0000 UTC",
+        "wire": "drought",
+        "fetched_at": "2026-12-24T18:16:56.404278+00:00",
+        "outlet_region": "Oregon",
+        "mention_text": "Oregon",
+        "osm_display": "Oregon",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "drought_declaration",
+        "usdm_dm_category": null,
+        "usdm_dm_label": null,
+        "usdm_in_drought": null,
+        "run_at": "2026-12-24T18:25:42.245322+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.311104,
+          39.059811
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.9news.com/article/tech/science/environment/colorado-gov-polis-declares-statewide-drought-emergency/73-2a0588c7-d5e9-45f6-a2ba-75a3dc27ca06",
+        "title": "Colorado Gov. Polis declares statewide drought emergency",
+        "snippet": "",
+        "url": "https://www.9news.com/article/tech/science/environment/colorado-gov-polis-declares-statewide-drought-emergency/73-2a0588c7-d5e9-45f6-a2ba-75a3dc27ca06",
+        "source": "9News",
+        "published_at": "06/04/2026, 07:00 AM, +0000 UTC",
+        "wire": "drought",
+        "fetched_at": "2026-12-24T18:16:56.404278+00:00",
+        "outlet_region": "Colorado",
+        "mention_text": "Colorado",
+        "osm_display": "Colorado",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "drought_declaration",
+        "usdm_dm_category": null,
+        "usdm_dm_label": null,
+        "usdm_in_drought": null,
+        "run_at": "2026-12-24T18:25:42.245322+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.563461,
+          31.054487
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.houstonchronicle.com/politics/texas/article/water-drought-charles-perry-20035631.php",
+        "title": "Inside a Texas senator's plan to fix the state's water shortage",
+        "snippet": "",
+        "url": "https://www.houstonchronicle.com/politics/texas/article/water-drought-charles-perry-20035631.php",
+        "source": "Houston Chronicle",
+        "published_at": "01/17/2025, 08:00 AM, +0000 UTC",
+        "wire": "drought",
+        "fetched_at": "2026-12-24T18:16:56.404278+00:00",
+        "outlet_region": "Texas",
+        "mention_text": "Texas",
+        "osm_display": "Texas",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "water_shortage",
+        "usdm_dm_category": null,
+        "usdm_dm_label": null,
+        "usdm_in_drought": null,
+        "run_at": "2026-12-24T18:25:42.245322+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.30249,
+          42.755966
+        ]
+      },
+      "properties": {
+        "article_id": "https://tribuneonlineng.com/how-intentional-aquifer-recharge-storage-can-prevent-water-shortage-in-nigeria-adele-bolaji-environmental-expert/",
+        "title": "How intentional aquifer recharge, storage can prevent water shortage in Nigeria \u2014 Adele-Bolaji, environmental expert",
+        "snippet": "",
+        "url": "https://tribuneonlineng.com/how-intentional-aquifer-recharge-storage-can-prevent-water-shortage-in-nigeria-adele-bolaji-environmental-expert/",
+        "source": "Tribune Online",
+        "published_at": "03/20/2025, 07:00 AM, +0000 UTC",
+        "wire": "drought",
+        "fetched_at": "2026-12-24T18:16:56.404278+00:00",
+        "outlet_region": "Wyoming",
+        "mention_text": "Nigeria",
+        "osm_display": "Nigeria, Wyoming",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "water_shortage",
+        "usdm_dm_category": null,
+        "usdm_dm_label": null,
+        "usdm_in_drought": null,
+        "run_at": "2026-12-24T18:25:42.245322+00:00"
+      }
     }
   ],
   "metadata": {
     "wire": "drought",
-    "last_updated": "2026-12-23T18:47:37.612420+00:00",
-    "total_features": 341
+    "last_updated": "2026-12-24T18:25:42.247130+00:00",
+    "total_features": 348
   }
 }
