@@ -9782,11 +9782,101 @@
         "usdm_in_drought": null,
         "run_at": "2026-12-24T18:25:42.245322+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.984862,
+          39.739236
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.denverwater.org/tap/drought-monitor-map-vs-denver-waters-drought-declaration",
+        "title": "The drought monitor map vs. Denver Water\u2019s drought declaration",
+        "snippet": "",
+        "url": "https://www.denverwater.org/tap/drought-monitor-map-vs-denver-waters-drought-declaration",
+        "source": "Denver Water",
+        "published_at": "12/23/2026, 03:52 AM, +0000 UTC",
+        "wire": "drought",
+        "fetched_at": "2026-12-25T18:18:18.416342+00:00",
+        "outlet_region": null,
+        "mention_text": "Denver Water",
+        "osm_display": "Denver Water",
+        "osm_type": "city",
+        "geocoded": true,
+        "event_type": "drought_declaration",
+        "usdm_dm_category": null,
+        "usdm_dm_label": null,
+        "usdm_in_drought": null,
+        "run_at": "2026-12-25T18:26:13.366145+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.928917,
+          35.565342
+        ]
+      },
+      "properties": {
+        "article_id": "https://oklahomafarmreport.com/2026/09/24/drought-monitor-oklahoma-exceptional-drought-reaches-20/",
+        "title": "Drought Monitor: Oklahoma Exceptional Drought Reaches 20%",
+        "snippet": "",
+        "url": "https://oklahomafarmreport.com/2026/09/24/drought-monitor-oklahoma-exceptional-drought-reaches-20/",
+        "source": "Oklahoma Farm Report",
+        "published_at": "09/24/2026, 07:00 AM, +0000 UTC",
+        "wire": "drought",
+        "fetched_at": "2026-12-25T18:18:18.416342+00:00",
+        "outlet_region": "Oklahoma",
+        "mention_text": "oklahoma",
+        "osm_display": "oklahoma",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "exceptional_drought",
+        "usdm_dm_category": null,
+        "usdm_dm_label": null,
+        "usdm_in_drought": null,
+        "run_at": "2026-12-25T18:26:13.366145+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.055374,
+          38.313515
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.weforum.org/stories/food-water-and-clean-air/water-shortage-supply-drought-nevada",
+        "title": "In Nevada, authorities have banned 'useless grass' to protect the water supply",
+        "snippet": "",
+        "url": "https://www.weforum.org/stories/food-water-and-clean-air/water-shortage-supply-drought-nevada",
+        "source": "World Economic Forum",
+        "published_at": "06/23/2021, 07:00 AM, +0000 UTC",
+        "wire": "drought",
+        "fetched_at": "2026-12-25T18:18:18.416342+00:00",
+        "outlet_region": "Nevada",
+        "mention_text": "Nevada",
+        "osm_display": "Nevada",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "drought_event",
+        "usdm_dm_category": null,
+        "usdm_dm_label": null,
+        "usdm_in_drought": null,
+        "run_at": "2026-12-25T18:26:13.366145+00:00"
+      }
     }
   ],
   "metadata": {
     "wire": "drought",
-    "last_updated": "2026-12-24T18:25:42.247130+00:00",
-    "total_features": 348
+    "last_updated": "2026-12-25T18:26:13.367543+00:00",
+    "total_features": 351
   }
 }
