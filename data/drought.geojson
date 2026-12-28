@@ -9872,11 +9872,71 @@
         "usdm_in_drought": null,
         "run_at": "2026-12-25T18:26:13.366145+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.30249,
+          42.755966
+        ]
+      },
+      "properties": {
+        "article_id": "https://tribune.net.ph/2026/10/20/water-shortage-threatens-oriental-mindoro-farms",
+        "title": "Water shortage threatens Oriental Mindoro farms",
+        "snippet": "",
+        "url": "https://tribune.net.ph/2026/10/20/water-shortage-threatens-oriental-mindoro-farms",
+        "source": "Daily Tribune",
+        "published_at": "10/20/2026, 07:00 AM, +0000 UTC",
+        "wire": "drought",
+        "fetched_at": "2026-12-28T21:57:41.659336+00:00",
+        "outlet_region": "Wyoming",
+        "mention_text": "Oriental Mindoro",
+        "osm_display": "Oriental Mindoro, Wyoming",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "water_shortage",
+        "usdm_dm_category": null,
+        "usdm_dm_label": null,
+        "usdm_in_drought": null,
+        "run_at": "2026-12-28T22:04:32.306276+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.686783,
+          27.766279
+        ]
+      },
+      "properties": {
+        "article_id": "https://weartv.com/news/local/water-shortage-warning-issued-as-northwest-florida-water-district-urges-conservation",
+        "title": "Water shortage warning issued as Northwest Florida Water District urges conservation",
+        "snippet": "",
+        "url": "https://weartv.com/news/local/water-shortage-warning-issued-as-northwest-florida-water-district-urges-conservation",
+        "source": "WEAR-TV",
+        "published_at": "02/12/2026, 08:00 AM, +0000 UTC",
+        "wire": "drought",
+        "fetched_at": "2026-12-28T21:57:41.659336+00:00",
+        "outlet_region": "Florida",
+        "mention_text": "florida",
+        "osm_display": "florida",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "water_shortage",
+        "usdm_dm_category": null,
+        "usdm_dm_label": null,
+        "usdm_in_drought": null,
+        "run_at": "2026-12-28T22:04:32.306276+00:00"
+      }
     }
   ],
   "metadata": {
     "wire": "drought",
-    "last_updated": "2026-12-27T17:53:49.549454+00:00",
-    "total_features": 351
+    "last_updated": "2026-12-28T22:04:32.307834+00:00",
+    "total_features": 353
   }
 }
