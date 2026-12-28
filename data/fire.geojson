@@ -29395,11 +29395,45 @@
         "firms_active_fire_nearby": null,
         "run_at": "2026-12-24T15:23:33.453950+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.311104,
+          39.059811
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.army.mil/article/294611/colorado_guard_provides_relief_during_aspen_acres_fire",
+        "title": "Colorado Guard provides relief during Aspen Acres Fire",
+        "snippet": "",
+        "url": "https://www.army.mil/article/294611/colorado_guard_provides_relief_during_aspen_acres_fire",
+        "source": "Army.mil",
+        "published_at": "08/13/2026, 07:00 AM, +0000 UTC",
+        "wire": "fire",
+        "fetched_at": "2026-12-28T18:17:07.257497+00:00",
+        "outlet_region": "Colorado",
+        "mention_text": "Aspen Acres Fire",
+        "osm_display": "Aspen Acres Fire, Colorado",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "wildfire_event",
+        "firms_dist_km": null,
+        "firms_frp_mw": null,
+        "firms_brightness": null,
+        "firms_acq_datetime": null,
+        "firms_confidence": null,
+        "firms_daynight": null,
+        "firms_active_fire_nearby": null,
+        "run_at": "2026-12-28T18:28:10.376544+00:00"
+      }
     }
   ],
   "metadata": {
     "wire": "fire",
-    "last_updated": "2026-12-27T15:07:41.809603+00:00",
-    "total_features": 873
+    "last_updated": "2026-12-28T18:28:10.381201+00:00",
+    "total_features": 874
   }
 }
