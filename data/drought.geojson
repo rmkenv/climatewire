@@ -9932,11 +9932,41 @@
         "usdm_in_drought": null,
         "run_at": "2026-12-28T22:04:32.306276+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.686783,
+          27.766279
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.cbsnews.com/miami/video/south-florida-company-sends-help-for-puerto-rico-amid-water-shortage-in-the-island/",
+        "title": "South Florida company sends help for Puerto Rico amid water shortage in the island",
+        "snippet": "",
+        "url": "https://www.cbsnews.com/miami/video/south-florida-company-sends-help-for-puerto-rico-amid-water-shortage-in-the-island/",
+        "source": "CBS News",
+        "published_at": "08/07/2026, 07:00 AM, +0000 UTC",
+        "wire": "drought",
+        "fetched_at": "2026-12-29T19:36:23.079638+00:00",
+        "outlet_region": "Florida",
+        "mention_text": "South Florida",
+        "osm_display": "South Florida",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "water_shortage",
+        "usdm_dm_category": null,
+        "usdm_dm_label": null,
+        "usdm_in_drought": null,
+        "run_at": "2026-12-29T19:43:08.107180+00:00"
+      }
     }
   ],
   "metadata": {
     "wire": "drought",
-    "last_updated": "2026-12-28T22:04:32.307834+00:00",
-    "total_features": 353
+    "last_updated": "2026-12-29T19:43:08.108625+00:00",
+    "total_features": 354
   }
 }
