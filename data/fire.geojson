@@ -29429,11 +29429,79 @@
         "firms_active_fire_nearby": null,
         "run_at": "2026-12-28T18:28:10.376544+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -157.498337,
+          21.094318
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.thestar.com/news/world/united-states/brush-fire-threatening-homes-and-forcing-evacuations-on-hawaii-s-big-island/article_3d69c9fe-ce6a-5187-a201-5b21c0eac97f.html",
+        "title": "Brush fire threatening homes and forcing evacuations on Hawaii\u2019s Big Island",
+        "snippet": "",
+        "url": "https://www.thestar.com/news/world/united-states/brush-fire-threatening-homes-and-forcing-evacuations-on-hawaii-s-big-island/article_3d69c9fe-ce6a-5187-a201-5b21c0eac97f.html",
+        "source": "Toronto Star",
+        "published_at": "12/29/2026, 02:26 PM, +0000 UTC",
+        "wire": "fire",
+        "fetched_at": "2026-12-29T16:03:15.247711+00:00",
+        "outlet_region": "Hawaii",
+        "mention_text": "Hawaii",
+        "osm_display": "Hawaii",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "wildfire_event",
+        "firms_dist_km": null,
+        "firms_frp_mw": null,
+        "firms_brightness": null,
+        "firms_acq_datetime": null,
+        "firms_confidence": null,
+        "firms_daynight": null,
+        "firms_active_fire_nearby": null,
+        "run_at": "2026-12-29T16:13:50.648204+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -157.498337,
+          21.094318
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.army.mil/article/297668/hawaii_national_guard_concludes_annual_wildfire_response",
+        "title": "Hawaii National Guard concludes annual wildfire response",
+        "snippet": "",
+        "url": "https://www.army.mil/article/297668/hawaii_national_guard_concludes_annual_wildfire_response",
+        "source": "Army.mil",
+        "published_at": "12/22/2026, 07:11 PM, +0000 UTC",
+        "wire": "fire",
+        "fetched_at": "2026-12-29T16:03:15.247711+00:00",
+        "outlet_region": "Hawaii",
+        "mention_text": "Hawaii National Guard",
+        "osm_display": "Hawaii National Guard",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "wildfire_event",
+        "firms_dist_km": null,
+        "firms_frp_mw": null,
+        "firms_brightness": null,
+        "firms_acq_datetime": null,
+        "firms_confidence": null,
+        "firms_daynight": null,
+        "firms_active_fire_nearby": null,
+        "run_at": "2026-12-29T16:13:50.648204+00:00"
+      }
     }
   ],
   "metadata": {
     "wire": "fire",
-    "last_updated": "2026-12-28T18:28:10.381201+00:00",
-    "total_features": 874
+    "last_updated": "2026-12-29T16:13:50.652814+00:00",
+    "total_features": 876
   }
 }
