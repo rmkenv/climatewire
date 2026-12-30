@@ -29497,11 +29497,147 @@
         "firms_active_fire_nearby": null,
         "run_at": "2026-12-29T16:13:50.648204+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -157.498337,
+          21.094318
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.pbs.org/newshour/nation/brush-fire-on-hawaiis-big-island-grows-threatening-homes-and-forcing-evacuations",
+        "title": "Brush fire threatening homes and forcing evacuations on Hawaii's Big Island",
+        "snippet": "",
+        "url": "https://www.pbs.org/newshour/nation/brush-fire-on-hawaiis-big-island-grows-threatening-homes-and-forcing-evacuations",
+        "source": "PBS",
+        "published_at": "12/29/2026, 06:40 PM, +0000 UTC",
+        "wire": "fire",
+        "fetched_at": "2026-12-30T15:38:27.742025+00:00",
+        "outlet_region": "Hawaii",
+        "mention_text": "Hawaii",
+        "osm_display": "Hawaii",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "wildfire_event",
+        "firms_dist_km": null,
+        "firms_frp_mw": null,
+        "firms_brightness": null,
+        "firms_acq_datetime": null,
+        "firms_confidence": null,
+        "firms_daynight": null,
+        "firms_active_fire_nearby": null,
+        "run_at": "2026-12-30T15:49:44.846374+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -157.498337,
+          21.094318
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.facebook.com/gmanews/videos/hawaii-national-guard-deploys-helicopters-to-battle-wildfire-gma-news-wildfire-r/1743790810704863/",
+        "title": "GMA News. . Hawaii National Guard deploys helicopters to battle wildfire | GMA News\n\nWILDFIRE RAGES IN HAWAII\n\nWATCH: The Hawaii National Guard deployed three military helicopters to battle a wildfire on Hawaii's Big Island, which has burned approximately 1,200 acres.\n\nThe National Guard also activated 26 personnel to assist local police in notifying residents of mandatory evacuations, reaching approximately 500 homes.\n\nCourtesy: Phillip L. Mallory via Reuters\n\nVisit www.gmanetwork.com/news for updates.",
+        "snippet": "",
+        "url": "https://www.facebook.com/gmanews/videos/hawaii-national-guard-deploys-helicopters-to-battle-wildfire-gma-news-wildfire-r/1743790810704863/",
+        "source": "Facebook",
+        "published_at": "12/30/2026, 07:35 AM, +0000 UTC",
+        "wire": "fire",
+        "fetched_at": "2026-12-30T15:38:27.742025+00:00",
+        "outlet_region": "Hawaii",
+        "mention_text": "Hawaii",
+        "osm_display": "Hawaii",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "evacuation_order",
+        "firms_dist_km": null,
+        "firms_frp_mw": null,
+        "firms_brightness": null,
+        "firms_acq_datetime": null,
+        "firms_confidence": null,
+        "firms_daynight": null,
+        "firms_active_fire_nearby": null,
+        "run_at": "2026-12-30T15:49:44.846374+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.070938,
+          44.572021
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.nuggetnews.com/story/2026/12/30/news/wildfire-in-the-state-of-oregon-is-getting-worse/39987.html",
+        "title": "Wildfire in the state of Oregon is getting worse",
+        "snippet": "",
+        "url": "https://www.nuggetnews.com/story/2026/12/30/news/wildfire-in-the-state-of-oregon-is-getting-worse/39987.html",
+        "source": "The Nugget Newspaper",
+        "published_at": "12/29/2026, 06:18 PM, +0000 UTC",
+        "wire": "fire",
+        "fetched_at": "2026-12-30T15:38:27.742025+00:00",
+        "outlet_region": "Oregon",
+        "mention_text": "Oregon",
+        "osm_display": "Oregon",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "wildfire_event",
+        "firms_dist_km": null,
+        "firms_frp_mw": null,
+        "firms_brightness": null,
+        "firms_acq_datetime": null,
+        "firms_confidence": null,
+        "firms_daynight": null,
+        "firms_active_fire_nearby": null,
+        "run_at": "2026-12-30T15:49:44.846374+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.490494,
+          47.400902
+        ]
+      },
+      "properties": {
+        "article_id": "https://dailydispatch.com/fire-news/washington/washingtons-growing-snowpack-offers-hope-for-2027-wildfire-season-after-devastating-year/",
+        "title": "Washington\u2019s growing snowpack offers hope for 2027 wildfire season after devastating year",
+        "snippet": "",
+        "url": "https://dailydispatch.com/fire-news/washington/washingtons-growing-snowpack-offers-hope-for-2027-wildfire-season-after-devastating-year/",
+        "source": "DailyDispatch.com",
+        "published_at": "12/30/2026, 02:01 PM, +0000 UTC",
+        "wire": "fire",
+        "fetched_at": "2026-12-30T15:38:27.742025+00:00",
+        "outlet_region": "Ohio",
+        "mention_text": "Washington",
+        "osm_display": "Washington, Ohio",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "wildfire_event",
+        "firms_dist_km": null,
+        "firms_frp_mw": null,
+        "firms_brightness": null,
+        "firms_acq_datetime": null,
+        "firms_confidence": null,
+        "firms_daynight": null,
+        "firms_active_fire_nearby": null,
+        "run_at": "2026-12-30T15:49:44.846374+00:00"
+      }
     }
   ],
   "metadata": {
     "wire": "fire",
-    "last_updated": "2026-12-29T16:13:50.652814+00:00",
-    "total_features": 876
+    "last_updated": "2026-12-30T15:49:44.852061+00:00",
+    "total_features": 880
   }
 }
