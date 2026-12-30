@@ -9962,11 +9962,41 @@
         "usdm_in_drought": null,
         "run_at": "2026-12-29T19:43:08.107180+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.928917,
+          35.565342
+        ]
+      },
+      "properties": {
+        "article_id": "https://oklahomafarmreport.com/2026/07/23/drought-monitor-exceptional-drought-creeps-higher-across-oklahoma/",
+        "title": "Drought Monitor: Exceptional Drought Creeps Higher Across Oklahoma",
+        "snippet": "",
+        "url": "https://oklahomafarmreport.com/2026/07/23/drought-monitor-exceptional-drought-creeps-higher-across-oklahoma/",
+        "source": "Oklahoma Farm Report",
+        "published_at": "07/23/2026, 07:00 AM, +0000 UTC",
+        "wire": "drought",
+        "fetched_at": "2026-12-30T19:00:38.087643+00:00",
+        "outlet_region": "Oklahoma",
+        "mention_text": "Oklahoma",
+        "osm_display": "Oklahoma",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "exceptional_drought",
+        "usdm_dm_category": null,
+        "usdm_dm_label": null,
+        "usdm_in_drought": null,
+        "run_at": "2026-12-30T19:07:54.550888+00:00"
+      }
     }
   ],
   "metadata": {
     "wire": "drought",
-    "last_updated": "2026-12-29T19:43:08.108625+00:00",
-    "total_features": 354
+    "last_updated": "2026-12-30T19:07:54.552735+00:00",
+    "total_features": 355
   }
 }
