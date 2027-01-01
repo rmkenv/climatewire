@@ -10052,11 +10052,41 @@
         "usdm_in_drought": null,
         "run_at": "2026-12-31T19:37:45.050720+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.686783,
+          27.766279
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.news4jax.com/news/local/2026/09/16/northeast-florida-water-shortage-threatens-springs-aquifer-recovery/",
+        "title": "Northeast Florida water shortage threatens springs, aquifer recovery",
+        "snippet": "",
+        "url": "https://www.news4jax.com/news/local/2026/09/16/northeast-florida-water-shortage-threatens-springs-aquifer-recovery/",
+        "source": "News4JAX",
+        "published_at": "09/15/2026, 07:00 AM, +0000 UTC",
+        "wire": "drought",
+        "fetched_at": "2027-01-01T19:25:55.990514+00:00",
+        "outlet_region": "Florida",
+        "mention_text": "Northeast Florida",
+        "osm_display": "Northeast Florida",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "water_shortage",
+        "usdm_dm_category": null,
+        "usdm_dm_label": null,
+        "usdm_in_drought": null,
+        "run_at": "2027-01-01T19:33:00.523064+00:00"
+      }
     }
   ],
   "metadata": {
     "wire": "drought",
-    "last_updated": "2026-12-31T19:37:45.052538+00:00",
-    "total_features": 357
+    "last_updated": "2027-01-01T19:33:00.525228+00:00",
+    "total_features": 358
   }
 }
