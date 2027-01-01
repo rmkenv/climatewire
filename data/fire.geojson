@@ -29701,11 +29701,45 @@
         "firms_active_fire_nearby": null,
         "run_at": "2026-12-31T16:02:30.949676+00:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.681564,
+          36.116203
+        ]
+      },
+      "properties": {
+        "article_id": "https://www.sfchronicle.com/california-wildfires/article/state-farm-settlement-la-wildfire-22605166.php",
+        "title": "Southern California wildfire survivors could get money from State Farm under new settlement",
+        "snippet": "",
+        "url": "https://www.sfchronicle.com/california-wildfires/article/state-farm-settlement-la-wildfire-22605166.php",
+        "source": "San Francisco Chronicle",
+        "published_at": "01/01/2027, 06:38 AM, +0000 UTC",
+        "wire": "fire",
+        "fetched_at": "2027-01-01T16:11:33.456051+00:00",
+        "outlet_region": "Texas",
+        "mention_text": "Southern California",
+        "osm_display": "Southern California, Texas",
+        "osm_type": "state",
+        "geocoded": true,
+        "event_type": "wildfire_event",
+        "firms_dist_km": null,
+        "firms_frp_mw": null,
+        "firms_brightness": null,
+        "firms_acq_datetime": null,
+        "firms_confidence": null,
+        "firms_daynight": null,
+        "firms_active_fire_nearby": null,
+        "run_at": "2027-01-01T16:27:29.333160+00:00"
+      }
     }
   ],
   "metadata": {
     "wire": "fire",
-    "last_updated": "2026-12-31T16:02:30.954308+00:00",
-    "total_features": 882
+    "last_updated": "2027-01-01T16:27:29.338242+00:00",
+    "total_features": 883
   }
 }
